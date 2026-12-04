@@ -10,8 +10,7 @@ I am a student taking CISC7204 Data Science and Data Analytics. I am interested 
 - Geospatial & Time-series data processing
 - Jupyter Notebook, GitHub, Data cleaning & exploratory analysis
 
-## Project Showcase
-**Project Title**: Contrasting Seismicity and Population Exposure Between the Asia-Pacific and the US West Coast, 1990–2023
+## Project 1: Contrasting Seismicity and Population Exposure Between the Asia-Pacific and the US West Coast, 1990–2023
 **Research Question**: How do seismic activity patterns and population earthquake exposure differ between the Asia-Pacific subduction zone and the US West Coast from 1990 to 2023?
 
 ![Project Visualisation](figures/seismic_map.png)
@@ -19,3 +18,6 @@ I am a student taking CISC7204 Data Science and Data Analytics. I am interested 
 
 🔗 Project Repository: https://github.com/lwengi/data-science-project
 ✅ Project Status: Completed
+
+## Assignment 1
+## Assignment 2
